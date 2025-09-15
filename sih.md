@@ -1,0 +1,3 @@
+- NE App tourist: maybe issue in live tracking,
+- Bus Live Tracking: solutions maybe existing
+- Student Gamification: 
