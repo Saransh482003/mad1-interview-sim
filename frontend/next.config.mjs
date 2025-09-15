@@ -1,7 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
-  // Removed output: "export" to allow API routes
+  output: "export",   // 👈 tells Next.js to do static export
 };
 
 export default nextConfig;
