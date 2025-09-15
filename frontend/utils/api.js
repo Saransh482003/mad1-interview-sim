@@ -10,12 +10,12 @@ const getApiBaseUrl = () => {
       return '';
     } else {
       // In production, use the direct backend URL (ngrok or deployed backend)
-      return process.env.NEXT_PUBLIC_BACKEND_URL || 'https://d5c04a2ee8c0.ngrok-free.app';
+      return process.env.NEXT_PUBLIC_BACKEND_URL || 'https://70f2c60df46b.ngrok-free.app';
     }
   }
   
   // Server-side: use localhost
-  return 'https://d5c04a2ee8c0.ngrok-free.app';
+  return 'https://70f2c60df46b.ngrok-free.app';
 };
 
 export const API_BASE_URL = getApiBaseUrl();

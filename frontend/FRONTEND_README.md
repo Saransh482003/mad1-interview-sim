@@ -14,7 +14,7 @@ npm run dev
 
 **What happens:**
 - Next.js runs on `http://localhost:3000`
-- API calls are proxied to `https://d5c04a2ee8c0.ngrok-free.app` (Flask backend)
+- API calls are proxied to `https://70f2c60df46b.ngrok-free.app` (Flask backend)
 - No CORS issues since requests go through Next.js proxy
 - Full Next.js features available
 
@@ -34,7 +34,7 @@ npm run build:static
 
 The app automatically detects the environment:
 
-- **Development**: Uses Next.js proxy (`/api/*` → `https://d5c04a2ee8c0.ngrok-free.app/api/*`)
+- **Development**: Uses Next.js proxy (`/api/*` → `https://70f2c60df46b.ngrok-free.app/api/*`)
 - **Production**: Uses direct backend URL (ngrok or deployed backend)
 
 ## Environment Variables
@@ -60,7 +60,7 @@ NEXT_PUBLIC_BACKEND_URL=https://your-ngrok-url.ngrok-free.app
 
 3. **Access Application:**
    - Frontend: `http://localhost:3000`
-   - Backend: `https://d5c04a2ee8c0.ngrok-free.app`
+   - Backend: `https://70f2c60df46b.ngrok-free.app`
 
 ## Troubleshooting CORS
 

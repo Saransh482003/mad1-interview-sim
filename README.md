@@ -32,7 +32,7 @@ A full-stack web application for conducting interactive machine learning intervi
    ```powershell
    python app.py
    ```
-   The backend will run on `https://d5c04a2ee8c0.ngrok-free.app`
+   The backend will run on `https://70f2c60df46b.ngrok-free.app`
 
 ### Frontend Setup
 
